@@ -21,14 +21,13 @@ PYODIDE = {"name": "pyodide", "version": "314.0.8", "files": ["*"],
 NPM_PACKAGES = [
     {"name": "@fortawesome/fontawesome-free", "version": "5.15.3", "files": ["css/**/*", "webfonts/**/*"]},
     {"name": "blockly", "version": "13.5.0", "files": ["blockly.min.js", "media/**/*"]},
-    {"name": "bootstrap", "version": "4.6.2", "files": ["dist/**/*"]},
-    {"name": "bootstrap-table", "version": "1.21.2", "files": ["dist/*", "dist/extensions/**/*"]},
-    {"name": "bootstrap-vue", "version": "2.23.1", "files": ["dist/*"]},
+    {"name": "bootstrap", "version": "5.3.9", "files": ["dist/css/bootstrap.min.css", "dist/js/bootstrap.bundle.min.js"]},
+    {"name": "bootstrap-table", "version": "1.28.0", "files": ["dist/*", "dist/extensions/**/*"]},
     {"name": "cropperjs", "version": "1.5.11", "files": ["dist/**/*"]},
     {"name": "golden-layout", "version": "2.6.0", "files": ["dist/**/*"]},
     {"name": "jquery", "version": "3.7.1", "files": ["dist/*"]},
     {"name": "monaco-editor", "version": "0.34.1", "files": ["dev/**/*"]},
-    {"name": "vue", "version": "2.6.14", "files": ["dist/*"]},
+    {"name": "vue", "version": "3.5.47", "files": ["dist/vue.global.js", "dist/vue.global.prod.js"]},
 ]
 
 

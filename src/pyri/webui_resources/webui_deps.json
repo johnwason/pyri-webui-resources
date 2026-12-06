@@ -37,31 +37,23 @@
     },
     {
       "name": "bootstrap",
-      "version": "4.6.2",
+      "version": "5.3.9",
       "files": [
-        "dist/**/*"
+        "dist/css/bootstrap.min.css",
+        "dist/js/bootstrap.bundle.min.js"
       ],
-      "tarball": "https://registry.npmjs.org/bootstrap/-/bootstrap-4.6.2.tgz",
-      "integrity": "sha512-51Bbp/Uxr9aTuy6ca/8FbFloBUJZLHwnhTcnjIeRn2suQWsWzcuJhGjKDB5eppVte/8oCdOL3VuwxvZDUggwGQ=="
+      "tarball": "https://registry.npmjs.org/bootstrap/-/bootstrap-5.3.9.tgz",
+      "integrity": "sha512-20cU0rcfw8WdxtVbmfU+xT2EjvVTw9Ror/h1Qvd7DXCujRg8OO9mdBCsmTHdJFf3BuadmBNJtgIuUXsBqSkk/w=="
     },
     {
       "name": "bootstrap-table",
-      "version": "1.21.2",
+      "version": "1.28.0",
       "files": [
         "dist/*",
         "dist/extensions/**/*"
       ],
-      "tarball": "https://registry.npmjs.org/bootstrap-table/-/bootstrap-table-1.21.2.tgz",
-      "integrity": "sha512-VVXiVI19PwR0Taq0N9jOaNCBnxIKsfnlcdaK8/jJBmK23cqor9NhtqH8MJ/UysSEt1sFv+p8yi1DZWHadtVdoQ=="
-    },
-    {
-      "name": "bootstrap-vue",
-      "version": "2.23.1",
-      "files": [
-        "dist/*"
-      ],
-      "tarball": "https://registry.npmjs.org/bootstrap-vue/-/bootstrap-vue-2.23.1.tgz",
-      "integrity": "sha512-SEWkG4LzmMuWjQdSYmAQk1G/oOKm37dtNfjB5kxq0YafnL2W6qUAmeDTcIZVbPiQd2OQlIkWOMPBRGySk/zGsg=="
+      "tarball": "https://registry.npmjs.org/bootstrap-table/-/bootstrap-table-1.28.0.tgz",
+      "integrity": "sha512-VAVMoXtDEjjJArDtSFW/jpUTCTURUYE9TNHzTYsztTGAbyyP/XIycL7B0tOjwY9Z9nURrpqsJU1yscAbt95C7g=="
     },
     {
       "name": "cropperjs",
@@ -101,12 +93,13 @@
     },
     {
       "name": "vue",
-      "version": "2.6.14",
+      "version": "3.5.47",
       "files": [
-        "dist/*"
+        "dist/vue.global.js",
+        "dist/vue.global.prod.js"
       ],
-      "tarball": "https://registry.npmjs.org/vue/-/vue-2.6.14.tgz",
-      "integrity": "sha512-x2284lgYvjOMj3Za7kqzRcUSxBboHqtgRE2zlos1qWaOye5yUmHn42LB1250NJBLRwEcdrB0JRwyPTEPhfQjiQ=="
+      "tarball": "https://registry.npmjs.org/vue/-/vue-3.5.47.tgz",
+      "integrity": "sha512-eb2WX28Y895u9wSVVDXr5pvipHb3U8wSvYqoT5UUqG5idmNjT169BDnhigOfkEP+zI6nDVnhHqZgrERpJ90M0w=="
     }
   ]
 }
